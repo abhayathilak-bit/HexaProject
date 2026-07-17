@@ -9,22 +9,11 @@ public class AddtoCartTest extends BaseTest {
     @Test
     public void onlineShopping() throws InterruptedException {
 
-        CartPage cp = new CartPage(driver);
+        CartPage cp = new CartPage(driver); // cart page object creation and using methods in it 
 
-        cp.checkout(
-                "Abhaya",
-                "Thilak",
-                "abhayathilak@gmail.com",
-                "Padinhare Kuyyalil House",
-                "Kannur",
-                "670672",
-                "US",
-                "123456789",
-                "Abhaya Thilak",
-                "12/30",
-                "256");
+        cp.checkout("Abhaya","Thilak","abhayathilak@gmail.com","Padinhare Kuyyalil House","Kannur","670672","US","123456789","Abhaya Thilak","12/30","256");
 
-        Thread.sleep(3000);
+       Thread.sleep(3000);
 
         System.out.println(driver.getCurrentUrl());
     }

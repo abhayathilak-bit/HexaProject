@@ -9,11 +9,11 @@ public class CartPage {
 
     WebDriver driver;
 
-    public CartPage(WebDriver driver) {
+    public CartPage(WebDriver driver) { // constructor 
         this.driver = driver;
     }
 
-    // Add To Cart
+    // Add To Cart button locate 
     By topRatedProduct = By.xpath("//button[text()='Add to Cart']");
     By womenWestern = By.xpath("//button[contains(@class,'bg-orange-600')]");
 
@@ -81,8 +81,8 @@ public class CartPage {
         driver.findElement(postalCode).sendKeys(code);
     }
 
-    public void selectCountry(String value) {
-        WebElement dropdown = driver.findElement(country);
+    public void selectCountry(String value) { //dropdown button selection 
+        WebElement dropdown = driver.findElement(country); // object creation 
         Select select = new Select(dropdown);
         select.selectByValue(value);
     }

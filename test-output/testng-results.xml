@@ -1,54 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-07-15T07:29:05 GMT+03:00" name="CrossBrowserSuite" finished-at="2026-07-15T07:29:23 GMT+03:00" duration-ms="18447">
+  <suite started-at="2026-07-17T07:08:18 GMT+03:00" name="Default suite" finished-at="2026-07-17T07:08:23 GMT+03:00" duration-ms="5204">
     <groups>
     </groups>
-    <test started-at="2026-07-15T07:29:05 GMT+03:00" name="ChromeTest" finished-at="2026-07-15T07:29:09 GMT+03:00" duration-ms="3713">
-      <class name="base.CrossBrowserTesting">
-        <test-method signature="launchbrowser(java.lang.String)[pri:0, instance:base.CrossBrowserTesting@235834f2]" started-at="2026-07-15T07:29:05 GMT+03:00" name="launchbrowser" finished-at="2026-07-15T07:29:09 GMT+03:00" duration-ms="3641" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[Chrome]]>
-              </value>
-            </param>
-          </params>
+    <test started-at="2026-07-17T07:08:18 GMT+03:00" name="Default test" finished-at="2026-07-17T07:08:23 GMT+03:00" duration-ms="5204">
+      <class name="base.Screenshot1">
+        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:base.Screenshot1@1bb5a082]" started-at="2026-07-17T07:08:18 GMT+03:00" name="initializeBrowser" finished-at="2026-07-17T07:08:20 GMT+03:00" duration-ms="2365" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- launchbrowser -->
-      </class> <!-- base.CrossBrowserTesting -->
-    </test> <!-- ChromeTest -->
-    <test started-at="2026-07-15T07:29:09 GMT+03:00" name="FirefoxTest" finished-at="2026-07-15T07:29:20 GMT+03:00" duration-ms="11110">
-      <class name="base.CrossBrowserTesting">
-        <test-method signature="launchbrowser(java.lang.String)[pri:0, instance:base.CrossBrowserTesting@3cd3e762]" started-at="2026-07-15T07:29:09 GMT+03:00" name="launchbrowser" finished-at="2026-07-15T07:29:20 GMT+03:00" duration-ms="11104" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[Firefox]]>
-              </value>
-            </param>
-          </params>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyRegistrationForm()[pri:0, instance:base.Screenshot1@1bb5a082]" started-at="2026-07-17T07:08:20 GMT+03:00" name="verifyRegistrationForm" finished-at="2026-07-17T07:08:22 GMT+03:00" duration-ms="2246" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- launchbrowser -->
-      </class> <!-- base.CrossBrowserTesting -->
-    </test> <!-- FirefoxTest -->
-    <test started-at="2026-07-15T07:29:20 GMT+03:00" name="EdgeTest" finished-at="2026-07-15T07:29:23 GMT+03:00" duration-ms="3571">
-      <class name="base.CrossBrowserTesting">
-        <test-method signature="launchbrowser(java.lang.String)[pri:0, instance:base.CrossBrowserTesting@7eac9008]" started-at="2026-07-15T07:29:20 GMT+03:00" name="launchbrowser" finished-at="2026-07-15T07:29:23 GMT+03:00" duration-ms="3565" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[Edge]]>
-              </value>
-            </param>
-          </params>
+        </test-method> <!-- verifyRegistrationForm -->
+        <test-method is-config="true" signature="browserQuit()[pri:0, instance:base.Screenshot1@1bb5a082]" started-at="2026-07-17T07:08:22 GMT+03:00" name="browserQuit" finished-at="2026-07-17T07:08:23 GMT+03:00" duration-ms="507" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- launchbrowser -->
-      </class> <!-- base.CrossBrowserTesting -->
-    </test> <!-- EdgeTest -->
-  </suite> <!-- CrossBrowserSuite -->
+        </test-method> <!-- browserQuit -->
+      </class> <!-- base.Screenshot1 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>

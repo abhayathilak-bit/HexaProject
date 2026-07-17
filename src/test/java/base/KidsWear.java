@@ -1,25 +1,23 @@
 package base;
 
-import java.time.Duration;
+
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.support.ui.Select;
-import org.testng.Assert;
-import org.testng.annotations.AfterMethod;
-import org.testng.annotations.BeforeMethod;
+
 import org.testng.annotations.Test;
 
 
 public class KidsWear extends BaseTest {
-	WebDriver driver ; 
+	
 	
 	
 @Test	
 public void onlineShopping() throws InterruptedException {
-		driver = new ChromeDriver();
+		
 		driver.navigate().to("https://hexaclothes.netlify.app/");
 		//Simple alert
 		
@@ -27,7 +25,7 @@ public void onlineShopping() throws InterruptedException {
 		kidsProduct.click(); // simple alert popup
 	    Thread.sleep(2000);
         WebElement kidsTshirt  = driver.findElement(By.xpath("//button[normalize-space()='Add to Cart']"));
-        kidsTshirt.click(); // simple alert popup
+        kidsTshirt.click(); 
         Thread.sleep(2000);
         
        WebElement cart = driver.findElement(By.xpath("//a[@href='/cart']"));
@@ -36,7 +34,7 @@ public void onlineShopping() throws InterruptedException {
        Thread.sleep(2000);
        
        WebElement proceedtoCheckout  = driver.findElement(By.xpath("//button[normalize-space()='Proceed to Checkout']"));
-       proceedtoCheckout.click(); // simple alert popup WebElement shippingInformationFirstname  = driver.findElement(By.xpath("//input[@placeholder='First Name']"));
+       proceedtoCheckout.click(); 
        WebElement shippingInformationFirstname  = driver.findElement(By.xpath("//input[@placeholder='First Name']"));
        shippingInformationFirstname.sendKeys("Abhaya");// simple alert popup
        WebElement lastName  = driver.findElement(By.xpath("//input[@placeholder='Last Name']"));

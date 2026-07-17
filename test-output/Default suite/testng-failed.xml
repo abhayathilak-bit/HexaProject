@@ -3,11 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="base.CrossBrowserTesting">
+      <class name="base.Screenshot1">
         <methods>
-          <include name="launchbrowser"/>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="verifyRegistrationForm"/>
         </methods>
-      </class> <!-- base.CrossBrowserTesting -->
+      </class> <!-- base.Screenshot1 -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

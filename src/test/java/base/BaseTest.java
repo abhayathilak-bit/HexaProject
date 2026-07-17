@@ -20,6 +20,7 @@ public class BaseTest {
 	}
 	@AfterMethod
 	public void browserQuit() {
+		driver.quit();
 		
 	}
 }

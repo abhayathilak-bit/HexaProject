@@ -6,11 +6,11 @@ package pages;
 	import org.openqa.selenium.WebDriver;
 	import org.openqa.selenium.WebElement;
 
-	public class KidsWear{
+	public class KidsWearPages{
 
 	    WebDriver driver;
 
-	    public KidsWear(WebDriver driver) {
+	    public KidsWearPages(WebDriver driver) {
 
 	        this.driver = driver;
 	    }
